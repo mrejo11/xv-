@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سیستم حضور و غیاب کارکنان</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>سیستم حضور و غیاب کارکنان</h1>
+
+        <div class="form-container">
+            <input type="text" id="employeeName" placeholder="نام کارمند" autocomplete="off">
+            <div id="suggestions" class="suggestions"></div>
+
+            <input type="text" id="employeeId" placeholder="کد پرسنلی">
+            <input type="text" id="department" placeholder="بخش">
+            <button onclick="addRecord()">ثبت حضور</button>
+        </div>
+
+        <div class="button-container">
+            <button onclick="printTable()">پرینت</button>
+            <button onclick="exportToExcel()">خروجی اکسل</button>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="جستجو در لیست...">
+        </div>
+
+        <table id="attendanceTable">
+            <thead>
+                <tr>
+                    <th>نام</th>
+                    <th>کد پرسنلی</th>
+                    <th>بخش</th>
+                    <th>تاریخ</th>
+                    <th>ساعت ورود</th>
+                    <th>ساعت خروج</th>
+                    <th>عملیات</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <!-- Records will be added here dynamically -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
